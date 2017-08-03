@@ -17,6 +17,9 @@ Todos los proyectos están escritos en *JavaScript* ([ES6](http://es6-features.o
 ## Versión desktop
 Está hecha con [Electron](https://electron.atom.io/). Hay instrucciones de cómo generar los binarios en el `README` de **gobstones-web**.
 
+## Contribución
+Toda propuesta de cambio debe ser realizada mediante un pull request, en donde se discutirá la solución entre todos los mantenedores.
+
 # Estructura de un proyecto .gbp
 
 Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el siguiente contenido: 
@@ -49,7 +52,7 @@ head 1 2
 ```
 
 ## Formato meta.yml
-Contiene metadatos del proyecto. Consta de las siguientes claves:
+Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html). Consta de las siguientes claves:
 
 |Clave|Tipo|Descripción|
 |--------------------------|-----|-----|
@@ -115,3 +118,8 @@ Las vestimentas constan de un conjunto de reglas que deben cumplirse para que un
     }
 }
 ```
+
+## Formato *.md
+Es el [Markdown](https://guides.github.com/features/mastering-markdown/) de toda la vida. Se pueden usar emojis escribiendo su identificador entre dos puntos (:) - [Lista completa](https://github.com/iamcal/js-emoji/blob/09465270019295c39f470e855e7a0788185f61c5/lib/emoji.js#L610).
+
+Para incluir imágenes que carguen rápido y estén bien centradas, hay que usar un link con base64. Conversor: [https://www.base64-image.de/](https://www.base64-image.de/).
