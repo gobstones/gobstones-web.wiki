@@ -1,20 +1,78 @@
-# Proyectos
+# Arquitectura general
 
 El proyecto consta de varios componentes:
 - [gobstones-web](https://github.com/gobstones/gobstones-web) ([producción](https://gobstones.github.io/gobstones-web) - [staging](https://gobstones.github.io/gobstones-web-staging): Componente frontend del IDE, donde se ejecutan las soluciones.
-- [gs-board](https://github.com/gobstones/gs-board): Componente que renderiza el tablero
+- [gs-board](https://github.com/gobstones/gs-board): Componente que renderiza el tablero.
 - [gs-element-blockly](https://github.com/program-ar/gs-element-blockly): Componente que renderiza el editor de bloques (creado con [Blockly](https://developers.google.com/blockly/)).
-- [Intérprete viejo](https://github.com/gobstones/gs-weblang-core) *(deprecado, pero a 08/2017 todavía en uso)*: Intérprete del lenguaje.
-- [Intérprete nuevo](https://github.com/gobstones/gobstones-interpreter) *(nuevo, pero a 08/2017 todavía en construcción)*: Intérprete del lenguaje.
+- [gs-weblang-core](https://github.com/gobstones/gs-weblang-core) (**INTÉRPRETE VIEJO**) *(deprecado, pero a 08/2017 todavía en uso)*: Intérprete del lenguaje.
+- [Intérprete nuevo](https://github.com/gobstones/gobstones-interpreter) (**INTÉRPRETE NUEVO**) *(nuevo, pero a 08/2017 todavía en construcción)*: Intérprete del lenguaje.
+- [ace-editor](https://github.com/ajaxorg/ace): Componente third party para mostrar un editor con resaltado de sintaxis. ¡Soporta la sintaxis de Gobstones!
 
-Los componentes de vista usan [Web Components](https://www.webcomponents.org/) con el framework [Polymer](https://www.polymer-project.org/) y manejan las dependencias usando [Bower](https://bower.io/).
+Los componentes de vista usan [Web Components](https://www.webcomponents.org/) con el framework [Polymer](https://www.polymer-project.org/) y manejan las dependencias usando [Bower](https://bower.io/). Los deploys se hacen a [Github Pages](https://pages.github.com/).
 
 Usamos [Travis CI](https://travis-ci.org/) como servidor de integración contínua para automatizar los deploys y/o correr tests.
 
 Todos los proyectos están escritos en *JavaScript* ([ES6](http://es6-features.org/)), salvo el tablero que usa [CoffeeScript](http://coffeescript.org/). 
 
-# Versión desktop
+## Versión desktop
 Está hecha con [Electron](https://electron.atom.io/). Hay instrucciones de cómo generar los binarios en el `README` de **gobstones-web**.
 
+# Estructura de un proyecto .gbp
 
+Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el siguiente contenido: 
 
+|Nombre de archivo|Uso|
+|--------------------------|-----|
+|`content.gbs` y/o `content.gbk`|Código del estudiante (texto y bloques)|
+|`backpack.gbs` y/o `backpack.gbk`|Biblioteca del estudiante (texto y bloques)|
+|`extra.gbs`|Biblioteca del docente|
+|`meta.yml`|Configuración del proyecto|
+|`*.gbb`|Tablero| 
+|`assets/attires/{nombre}/config.yml`|Asociaciones de la vestimenta {nombre}|
+|`assets/attires/{nombre}/*.{png-jpg}`|Imagenes de la vestimenta {nombre}|
+|`description.md`|Consigna|
+
+## Formato *.gbs
+Es código gobstones en texto plano.
+
+## Formato *.gbk
+Es una representación en XML del workspace de Blockly.
+
+## Formato *.gbb
+Representa a un tablero con el siguiente formato:
+```
+GBB/1.0
+size 9 9
+cell 0 0 Azul 0 Negro 0 Rojo 0 Verde 1
+cell 1 2 Rojo 23
+head 1 2
+```
+
+## Formato meta.yml
+Contiene metadatos del proyecto. Consta de las siguientes claves:
+
+|Clave|Tipo|Descripción|
+|--------------------------|-----|-----|
+|`name`|**String**|Nombre del proyecto|
+|`type`|`blocks` o `code`|Modo en el que se editó por última vez|
+|`library`|**Object**|Opciones de biblioteca|
+|`library.visible`|**Boolean**|Mostrar botón de biblioteca|
+|`source`|**Objecct**|Opciones de sección de código|
+|`source.visible`|**Boolean**|Mostrar código por default|
+|`board`|**Object**|Opciones de sección de tablero|
+|`board.active`|**Number**|Número de tablero seleccionado por default|
+|`board.initial_board_source`|`selected` o `random`|Determina el modo de selección de tablero para cada ejecución|
+|`board.visible_edition`|**Boolean**|Mostrar sección de edición|
+|`board.user_permissions`|**Object**|Permisos|
+|`board.user_permissions.can_change_source`|**Boolean**|Puede cambiar la fuente de tablero inicial|
+|`board.user_permissions.can_edit_board`|**Boolean**|Puede editar el tablero|
+|`execution_speed`|**Object**|Determina la velocidad de ejecución|
+|`execution_speed.active`|`low`, `medium`, `high` o `instantaneous`|Velocidad de ejecución por default|
+|`execution_speed.user_permissions`|**Object**|Permisos|
+|`execution_speed.user_permissions.can_change_speed`|**Boolean**|Puede cambiar la velocidad de ejecución|
+|`attire`|**Object**|Opciones de vestimentas|
+|`attire.active`|**String**|Nombre de la vestimenta seleccionada por default|
+|`attire.visible`|**Boolean**|Mostrar la vestimenta por default|
+|`attire.user_permissions`|**Object**|Permisos|
+|`attire.user_permissions.can_toggle_visibility`|**Boolean**|Puede mostrar u ocultar la vestimenta|
+|`blocks`|**Object**|Configuración para el editor de bloques. Consultar en [gs-element-blockly](https://github.com/program-ar/gs-element-blockly)|
