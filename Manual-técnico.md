@@ -80,7 +80,7 @@ Contiene metadatos del proyecto. Consta de las siguientes claves:
 ## Formato vestimenta.xml
 Las vestimentas constan de un conjunto de reglas que deben cumplirse para que una celda se "vista" con cierta imagen. Ejemplo: (en JSON, por practicidad)
 
-```json
+```js
 {
   "name": "Prueba",
   "rules": [
