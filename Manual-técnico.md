@@ -69,6 +69,7 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`board.user_permissions`|**Object**|Permisos|
 |`board.user_permissions.can_change_source`|**Boolean**|Puede cambiar la fuente de tablero inicial|
 |`board.user_permissions.can_edit_board`|**Boolean**|Puede editar el tablero|
+|`board.user_permissions.can_view_edition_panel`|**Boolean**|Determina si puede ver el toolbox de tableros|
 |`execution_speed`|**Object**|Determina la velocidad de ejecución|
 |`execution_speed.active`|`low`, `medium`, `high` o `instantaneous`|Velocidad de ejecución por default|
 |`execution_speed.user_permissions`|**Object**|Permisos|
