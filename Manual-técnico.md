@@ -83,8 +83,8 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`attire.user_permissions.can_toggle_visibility`|**Boolean**|Puede mostrar u ocultar la vestimenta|
 |`blocks`|**Object**|Configuración para el editor de bloques. Consultar en [gs-element-blockly](https://github.com/program-ar/gs-element-blockly)|
 
-## Formato vestimenta.xml
-Las vestimentas constan de un conjunto de reglas que deben cumplirse para que una celda se "vista" con cierta imagen. Ejemplo: (en JSON, por practicidad)
+## Formato vestimenta.yml
+Las vestimentas constan de un conjunto de reglas que deben cumplirse para que una celda se "vista" con cierta imagen. Ejemplo: (en JSON)
 
 ```js
 {
