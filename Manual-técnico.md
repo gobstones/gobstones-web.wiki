@@ -68,8 +68,9 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`board.visible_edition`|**Boolean**|Mostrar la sección de edición|
 |`board.collapse_toolbox`|**Boolean**|Mostrar inicialmente colapsada la sección de edición|
 |`board.user_permissions`|**Object**|Permisos|
-|`board.user_permissions.can_change_source`|**Boolean**|Puede cambiar la fuente de tablero inicial|
-|`board.user_permissions.can_edit_board`|**Boolean**|Puede editar el tablero|
+|`board.user_permissions.can_change_initial_board`|**Boolean**|Puede cambiar de tablero inicial, y si tiene *can_edit_board* puede agregar y quitar tableros|
+|`board.user_permissions.can_change_initial_board_source`|**Boolean**|Puede cambiar la fuente de tablero inicial (random o seleccionado)|
+|`board.user_permissions.can_edit_board`|**Boolean**|Puede editar el tablero inicial|
 |`board.user_permissions.can_view_size_section`|**Boolean**|Puede ver la sección de tamaño *(default: true)*|
 |`board.user_permissions.can_view_attire_section`|**Boolean**|Puede ver la sección de vestimentas *(default: true)*|
 |`execution_speed`|**Object**|Determina la velocidad de ejecución|
