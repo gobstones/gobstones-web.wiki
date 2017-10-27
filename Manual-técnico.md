@@ -127,3 +127,20 @@ Las vestimentas constan de un conjunto de reglas que deben cumplirse para que un
 Es el [Markdown](https://guides.github.com/features/mastering-markdown/) de toda la vida. Se pueden usar emojis escribiendo su identificador entre dos puntos (:) - [Lista completa](https://github.com/iamcal/js-emoji/blob/09465270019295c39f470e855e7a0788185f61c5/lib/emoji.js#L610).
 
 Para incluir imágenes que carguen rápido y estén bien centradas, hay que usar un link con base64. Conversor: [https://www.base64-image.de/](https://www.base64-image.de/).
+
+Tableros gobstones pueden ser renderizados usando las vestimentas del ejercicio. Ejemplo:
+
+```html
+    <gs-board attire-src="mines">
+      GBB/1.0
+      size 4 3
+      cell 1 2 Azul 0 Negro 1 Rojo 4 Verde 0
+      cell 3 2 Azul 1 Negro 0 Rojo 5 Verde 1
+      cell 3 1 Azul 1 Negro 0 Rojo 0 Verde 0
+      cell 3 0 Azul 0 Negro 1 Rojo 0 Verde 0
+      cell 2 2 Azul 0 Negro 0 Rojo 1 Verde 0
+      cell 2 0 Azul 0 Negro 0 Rojo 0 Verde 1
+      cell 2 1 Azul 0 Negro 6 Rojo 0 Verde 0
+      head 2 1
+    </gs-board>
+```
