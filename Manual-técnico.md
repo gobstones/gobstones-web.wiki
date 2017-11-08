@@ -4,8 +4,8 @@ El proyecto consta de varios componentes:
 - [gobstones-web](https://github.com/gobstones/gobstones-web) ([producción](https://gobstones.github.io/gobstones-web) - [staging](https://gobstones.github.io/gobstones-web-staging): Componente frontend del IDE, donde se ejecutan las soluciones.
 - [gs-board](https://github.com/gobstones/gs-board): Componente que renderiza el tablero.
 - [gs-element-blockly](https://github.com/program-ar/gs-element-blockly): Componente que renderiza el editor de bloques (creado con [Blockly](https://developers.google.com/blockly/)).
-- [gs-weblang-core](https://github.com/gobstones/gs-weblang-core) (**INTÉRPRETE VIEJO**) *(deprecado, pero a 08/2017 todavía en uso)*: Intérprete del lenguaje.
-- [Intérprete nuevo](https://github.com/gobstones/gobstones-interpreter) (**INTÉRPRETE NUEVO**) *(nuevo, pero a 08/2017 todavía en construcción)*: Intérprete del lenguaje.
+- [gobstones-interpreter](https://github.com/gobstones/gobstones-interpreter): Intérprete del lenguaje.
+- [gs-weblang-core](https://github.com/gobstones/gs-weblang-core) (**INTÉRPRETE VIEJO - DEPRECADO**): Intérprete del lenguaje.
 - [ace-editor](https://github.com/ajaxorg/ace): Componente third party para mostrar un editor con resaltado de sintaxis. ¡Soporta la sintaxis de Gobstones!
 
 Los componentes de vista usan [Web Components](https://www.webcomponents.org/) con el framework [Polymer](https://www.polymer-project.org/) y manejan las dependencias usando [Bower](https://bower.io/). Los deploys se hacen a [Github Pages](https://pages.github.com/).
