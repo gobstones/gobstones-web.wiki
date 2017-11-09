@@ -57,8 +57,8 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |Clave|Tipo|Descripción|
 |--------------------------|-----|-----|
 |`name`|**String**|Nombre del proyecto|
-|`library`|**Object**|Opciones de biblioteca|
-|`library.visible`|**Boolean**|Mostrar botón de biblioteca (Ignorada en **modo bloques**)||
+|`library`|**Object**|Opciones de biblioteca (ignoradas en **modo bloques**)|
+|`library.visible`|**Boolean**|Mostrar botón de biblioteca|
 |`source`|**Objecct**|Opciones de sección de código|
 |`source.visible`|**Boolean**|Mostrar código por default|
 |`board`|**Object**|Opciones de sección de tablero|
