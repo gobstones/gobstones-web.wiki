@@ -73,7 +73,7 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`board.user_permissions.can_view_size_section`|**Boolean**|Puede ver la sección de tamaño *(default: true)*|
 |`board.user_permissions.can_view_attire_section`|**Boolean**|Puede ver la sección de vestimentas *(default: true)*|
 |`execution_speed`|**Object**|Determina la velocidad de ejecución|
-|`execution_speed.active`|`low`, `medium`, `high` o `instantaneous`|Velocidad de ejecución por default|
+|`execution_speed.active`|`low`, `medium`, `high`, `superhigh` o `instantaneous`|Velocidad de ejecución por default|
 |`execution_speed.user_permissions`|**Object**|Permisos|
 |`execution_speed.user_permissions.can_change_speed`|**Boolean**|Puede cambiar la velocidad de ejecución|
 |`attire`|**Object**|Opciones de vestimentas|
