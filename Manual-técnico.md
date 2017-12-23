@@ -36,6 +36,7 @@ Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el 
 |`description.md`|Consigna|
 
 La estructura vieja posee algunas diferencias
+
 |Nombre de archivo|Uso|
 |--------------------------|-----|
 |`projectName.gbs` y/o `projectName.gbjs`|Código del estudiante (texto y bloques)|
