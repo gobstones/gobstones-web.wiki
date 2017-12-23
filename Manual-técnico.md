@@ -109,6 +109,7 @@ Las vestimentas constan de un conjunto de reglas que deben cumplirse para que un
               // exactamente dos negras, cualquier cantidad de verdes, sí o sí tiene que ser el cabezal
   , { "when": { "blue": "*", "black": "+", "red": 5, "green": "*", "head": false }, "image": "Más comodines.png" }
               // por lo menos una negra, cero o más azules y verdes, 5 rojas, y sí o sí tiene que *NO* ser el cabezal
+  ]
 }
 ```
 
