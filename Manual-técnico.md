@@ -35,11 +35,24 @@ Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el 
 |`assets/attires/{nombre}/*.{png-jpg}`|Imagenes de la vestimenta {nombre}|
 |`description.md`|Consigna|
 
+La estructura vieja posee algunas diferencias
+|Nombre de archivo|Uso|
+|--------------------------|-----|
+|`projectName.gbs` y/o `projectName.gbjs`|Código del estudiante (texto y bloques)|
+|`projectName.gbl` y/o `projectName.gbjl`|Biblioteca del estudiante (texto y bloques)|
+|`projectName.gbt`|Biblioteca del docente|
+|`projectName.json`|Configuración del proyecto|
+|`*.gbb`|Tablero| 
+|`attires/{nombre}/config.json`|Asociaciones de la vestimenta {nombre}|
+|`attires/{nombre}/*.{png-jpg}`|Imagenes de la vestimenta {nombre}|
+|`description.md`|Consigna|
+|`image.png`|Imagen de 300x300 para portada|
+
 ## Formato *.gbs
 Es código gobstones en texto plano.
 
-## Formato *.gbk
-Es una representación en XML del workspace de Blockly.
+## Formato *.gbk (o *.gbjs/*.gbjl)
+Es una representación en XML del workspace de Blockly. Es generada automáticamente por Blockly, y suele ser dependiente de versión.
 
 ## Formato *.gbb
 Representa a un tablero con el siguiente formato:
@@ -51,7 +64,7 @@ cell 1 2 Rojo 23
 head 1 2
 ```
 
-## Formato meta.yml
+## Formato meta.yml (o .json)
 Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html). Consta de las siguientes claves:
 
 |Clave|Tipo|Descripción|
@@ -59,7 +72,7 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`name`|**String**|Nombre del proyecto|
 |`library`|**Object**|Opciones de biblioteca (ignoradas en **modo bloques**)|
 |`library.visible`|**Boolean**|Mostrar botón de biblioteca|
-|`source`|**Objecct**|Opciones de sección de código|
+|`source`|**Object**|Opciones de sección de código|
 |`source.visible`|**Boolean**|Mostrar código por default|
 |`board`|**Object**|Opciones de sección de tablero|
 |`board.active`|**Number**|Número de tablero seleccionado por default|
@@ -83,49 +96,26 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`attire.user_permissions.can_toggle_visibility`|**Boolean**|Puede mostrar u ocultar la vestimenta|
 |`blocks`|**Object**|Configuración para el editor de bloques. Consultar en [gs-element-blockly](https://github.com/program-ar/gs-element-blockly)|
 
-## Formato vestimenta.yml
+## Formato vestimenta.yml (o .json)
 Las vestimentas constan de un conjunto de reglas que deben cumplirse para que una celda se "vista" con cierta imagen. Ejemplo: (en JSON)
 
 ```js
 {
   "name": "Prueba",
   "rules": [
-    {
-      "when": {
-        "blue": 0,
-        "black": 0,
-        "red": 0,
-        "green": 0
-      },
-      "image": "Fondo.png"
-    },
-    {
-      "when": {
-        "blue": 0,
-        "black": 2, // exactamente dos negras
-        "red": 0,
-        "green": "*", // cualquier cantidad de verdes
-        "head": true // sí o sí tiene que ser el cabezal
-      },
-      "image": "Otra.png"
-    },
-    {
-      "when": {
-        "blue": "*",
-        "black": "+", // por lo menos una negra
-        "red": 5,
-        "green": "*",
-        "head": false // sí o sí tiene que *NO* ser el cabezal
-      },
-      "image": "Más comodines.png"
-    }
+    { "when": { "blue": 0, "black": 0, "red": 0, "green": 0 }, "image": "Fondo.png" }
+  , { "when": { "blue": 0, "black": 2, "red": 0, "green": "*", "head": true }, "image": "Otra.png" }
+              // exactamente dos negras, cualquier cantidad de verdes, sí o sí tiene que ser el cabezal
+  , { "when": { "blue": "*", "black": "+", "red": 5, "green": "*", "head": false }, "image": "Más comodines.png" }
+              // por lo menos una negra, cero o más azules y verdes, 5 rojas, y sí o sí tiene que *NO* ser el cabezal
 }
 ```
 
 ## Formato *.md
 Es el [Markdown](https://guides.github.com/features/mastering-markdown/) de toda la vida. Se pueden usar emojis escribiendo su identificador entre dos puntos (:) - [Lista completa](https://github.com/iamcal/js-emoji/blob/09465270019295c39f470e855e7a0788185f61c5/lib/emoji.js#L610).
 
-Para incluir imágenes que carguen rápido y estén bien centradas, hay que usar un link con base64. Conversor: [https://www.base64-image.de/](https://www.base64-image.de/).
+Se pueden poner imágenes usando link a una imagen en base64. Para incluir imágenes que carguen rápido, puedan usarse offline y estén bien centradas, se recomienda poner el contenido en base64 directamente en el .md con `<center>![La imagen en base64](data:image/png;base64,iV...)</center>`. 
+Conversor: [https://www.base64-image.de/](https://www.base64-image.de/).
 
 Tableros gobstones pueden ser renderizados usando las vestimentas del ejercicio. Ejemplo:
 
