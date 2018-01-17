@@ -5,6 +5,7 @@ El proyecto consta de varios componentes:
 - [gs-board](https://github.com/gobstones/gs-board): Componente que renderiza el tablero.
 - [gs-element-blockly](https://github.com/program-ar/gs-element-blockly): Componente que renderiza el editor de bloques (creado con [Blockly](https://developers.google.com/blockly/)).
 - [gobstones-interpreter](https://github.com/gobstones/gobstones-interpreter): Intérprete del lenguaje.
+- [gobstones-cli](https://github.com/gobstones/gobstones-cli): Herramienta de línea de comandos para ejecutar el intérprete.
 - [gs-weblang-core](https://github.com/gobstones/gs-weblang-core) (**INTÉRPRETE VIEJO - DEPRECADO**): Intérprete del lenguaje.
 - [ace-editor](https://github.com/ajaxorg/ace): Componente third party para mostrar un editor con resaltado de sintaxis. ¡Soporta la sintaxis de Gobstones!
 
@@ -32,10 +33,10 @@ Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el 
 |`meta.yml`|Configuración del proyecto|
 |`*.gbb`|Tablero| 
 |`assets/attires/{nombre}/config.yml`|Asociaciones de la vestimenta {nombre}|
-|`assets/attires/{nombre}/*.{png-jpg}`|Imagenes de la vestimenta {nombre}|
+|`assets/attires/{nombre}/*.{png-jpg}`|Imágenes de la vestimenta {nombre}|
 |`description.md`|Consigna|
 
-La estructura vieja posee algunas diferencias
+La estructura vieja posee algunas diferencias:
 
 |Nombre de archivo|Uso|
 |--------------------------|-----|
@@ -45,7 +46,7 @@ La estructura vieja posee algunas diferencias
 |`projectName.json`|Configuración del proyecto|
 |`*.gbb`|Tablero| 
 |`attires/{nombre}/config.json`|Asociaciones de la vestimenta {nombre}|
-|`attires/{nombre}/*.{png-jpg}`|Imagenes de la vestimenta {nombre}|
+|`attires/{nombre}/*.{png-jpg}`|Imágenes de la vestimenta {nombre}|
 |`description.md`|Consigna|
 |`image.png`|Imagen de 300x300 para portada|
 
@@ -73,6 +74,7 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`name`|**String**|Nombre del proyecto|
 |`library`|**Object**|Opciones de biblioteca (ignoradas en **modo bloques**)|
 |`library.visible`|**Boolean**|Mostrar botón de biblioteca|
+|`library.percentage`|**Number**|Porcentaje de visibilidad de la sección de código|
 |`source`|**Object**|Opciones de sección de código|
 |`source.visible`|**Boolean**|Mostrar código por default|
 |`board`|**Object**|Opciones de sección de tablero|
