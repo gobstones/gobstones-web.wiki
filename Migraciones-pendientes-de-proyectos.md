@@ -1,4 +1,4 @@
 - Reemplazar todas las "@" de `BlockIds` por 'a'.
 - Recrear todos los `procedures_*` y `variables_get` para que tengan `id`, `parent`.
 - Recrear todos los `InteractiveProgram`.
-- Convertir al "Estándar Mumuki" (https://github.com/gobstones/gobstones-web/pull/191).
+- Convertir al "Estándar Mumuki", que lo tenemos sin mergear hace rato (https://github.com/gobstones/gobstones-web/pull/191).
