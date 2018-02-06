@@ -1,7 +1,7 @@
 # Arquitectura general
 
 El proyecto consta de varios componentes:
-- [gobstones-web](https://github.com/gobstones/gobstones-web) ([producción-código](https://gobstones.github.io/gobstones-web) - [producción-junior](https://gobstones.github.io/gobstones-jr) - [staging-código](https://gobstones.github.io/gobstones-web-staging) - [staging-junior](https://gobstones.github.io/gobstones-web-staging/#/blocks): Componente frontend del IDE, donde se ejecutan las soluciones.
+- [gobstones-web](https://github.com/gobstones/gobstones-web) ([producción-código](https://gobstones.github.io/gobstones-web) - [producción-junior](https://gobstones.github.io/gobstones-jr) - [staging-código](https://gobstones.github.io/gobstones-web-staging) - [staging-junior](https://gobstones.github.io/gobstones-web-staging/#/blocks)): Componente frontend del IDE, donde se ejecutan las soluciones.
 - [gs-board](https://github.com/gobstones/gs-board): Componente que renderiza el tablero.
 - [gs-element-blockly](https://github.com/program-ar/gs-element-blockly): Componente que renderiza el editor de bloques (creado con [Blockly](https://developers.google.com/blockly/)).
 - [gobstones-interpreter](https://github.com/gobstones/gobstones-interpreter): Intérprete del lenguaje.
