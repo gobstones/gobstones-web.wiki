@@ -36,7 +36,7 @@ Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el 
 |`assets/attires/{nombre}/*.{png-jpg}`|Imágenes de la vestimenta {nombre}|
 |`description.md`|Consigna|
 
-La estructura vieja posee algunas diferencias:
+La estructura vieja posee algunas diferencias: **(DEPRECADO)**
 
 |Nombre de archivo|Uso|
 |--------------------------|-----|
@@ -53,7 +53,7 @@ La estructura vieja posee algunas diferencias:
 ## Formato *.gbs
 Es código gobstones en texto plano.
 
-## Formato *.gbk (o *.gbjs/*.gbjl)
+## Formato *.gbk
 Es una representación en XML del workspace de Blockly. Es generada automáticamente por Blockly, y suele ser dependiente de versión.
 
 ## Formato *.gbb
@@ -66,7 +66,7 @@ cell 1 2 Rojo 23
 head 1 2
 ```
 
-## Formato meta.yml (o .json)
+## Formato meta.yml
 Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html). Consta de las siguientes claves:
 
 |Clave|Tipo|Descripción|
@@ -99,7 +99,7 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`attire.user_permissions.can_toggle_visibility`|**Boolean**|Puede mostrar u ocultar la vestimenta|
 |`blocks`|**Object**|Configuración para el editor de bloques. Consultar en [gs-element-blockly](https://github.com/program-ar/gs-element-blockly)|
 
-## Formato vestimenta.yml (o .json)
+## Formato vestimenta.yml
 Las vestimentas constan de un conjunto de reglas que deben cumplirse para que una celda se "vista" con cierta imagen. Ejemplo: (en JSON)
 
 ```js
