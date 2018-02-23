@@ -74,9 +74,9 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`name`|**String**|Nombre del proyecto|
 |`library`|**Object**|Opciones de biblioteca (ignoradas en **modo bloques**)|
 |`library.visible`|**Boolean**|Mostrar botón de biblioteca|
-|`library.percentage`|**Number**|Porcentaje de visibilidad de la sección de código|
 |`source`|**Object**|Opciones de sección de código|
 |`source.visible`|**Boolean**|Mostrar código por default|
+|`source.percentage`|**Number**|Porcentaje de visibilidad de la sección de código|
 |`board`|**Object**|Opciones de sección de tablero|
 |`board.active`|**Number**|Número de tablero seleccionado por default|
 |`board.initial_board_source`|`selected` o `random`|Determina el modo de selección de tablero para cada ejecución|
