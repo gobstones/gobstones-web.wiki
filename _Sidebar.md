@@ -1,1 +1,1 @@
-- [Manual técnico](Manual técnico)
+- [[Manual técnico|Manual técnico]]
