@@ -100,17 +100,21 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`blocks`|**Object**|Configuración para el editor de bloques. Consultar en [gs-element-blockly](https://github.com/program-ar/gs-element-blockly)|
 
 ## Formato vestimenta.yml
-Las vestimentas constan de un conjunto de reglas que deben cumplirse para que una celda se "vista" con cierta imagen. Ejemplo: (en JSON)
+Las vestimentas constan de un conjunto de reglas que deben cumplirse para que una celda se "vista" con cierta imagen (o texto). Ejemplo: (en JSON)
 
 ```js
 {
   "name": "Prueba",
   "rules": [
-    { "when": { "blue": 0, "black": 0, "red": 0, "green": 0 }, "image": "Fondo.png" }
-  , { "when": { "blue": 0, "black": 2, "red": 0, "green": "*", "head": true }, "image": "Otra.png" }
-              // exactamente dos negras, cualquier cantidad de verdes, sí o sí tiene que ser el cabezal
-  , { "when": { "blue": "*", "black": "+", "red": 5, "green": "*", "head": false }, "image": "Más comodines.png" }
-              // por lo menos una negra, cero o más azules y verdes, 5 rojas, y sí o sí tiene que *NO* ser el cabezal
+    { "when": { "blue": 0, "black": 0, "red": 0, "green": 0 }, "image": "Fondo.png" },
+    { "when": { "blue": 0, "black": 2, "red": 0, "green": "*", "head": true }, "image": "Otra.png" },
+    // exactamente dos negras, cualquier cantidad de verdes, sí o sí tiene que ser el cabezal
+
+    { "when": { "blue": 0, "black": 2, "red": 0, "green": "*", "head": true }, "text": "hol" },
+    // muestra el texto "hol" en vez de una imagen
+
+    { "when": { "blue": "*", "black": "+", "red": 5, "green": "*", "head": false }, "image": "Más comodines.png" }
+    // por lo menos una negra, cero o más azules y verdes, 5 rojas, y sí o sí tiene que *NO* ser el cabezal
   ]
 }
 ```
