@@ -98,6 +98,7 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`attire.user_permissions`|**Object**|Permisos|
 |`attire.user_permissions.can_toggle_visibility`|**Boolean**|Puede mostrar u ocultar la vestimenta|
 |`blocks`|**Object**|Configuración para el editor de bloques. Consultar en [gs-element-blockly](https://github.com/program-ar/gs-element-blockly)|
+|`customErrors`|**Object**|Mapeo de errores custom para bloques o código|
 
 ## Formato vestimenta.yml
 Las vestimentas constan de un conjunto de reglas que deben cumplirse para que una celda se "vista" con cierta imagen (o texto). Ejemplo: (en JSON)
@@ -140,4 +141,27 @@ Tableros gobstones pueden ser renderizados usando las vestimentas del ejercicio.
       cell 2 1 Azul 0 Negro 6 Rojo 0 Verde 0
       head 2 1
     </gs-board>
+```
+
+## Mapeo de errores custom
+En el campo `customErrors` de `meta.yml` se pueden transformar errores. Ejemplo:
+
+```yml
+  # Lista de transformaciones de errores...
+  # Para ver los valores posibles de "block", "error", y los argumentos ("args") entregados por el intérprete, provocar un error y mirar el log en la consola del Chrome. Se puede interactuar con ellos usando el identificador lastError.
+  - when:
+      block: # (obligatorio) (lista, o string con nombre de bloque, o "*") bloques a los que afecta esta regla
+        - Poner
+      error: primitive-argument-type-mismatch # (obligatorio) # (lista, o string con código de error, o "*") errores que estamos queriendo capturar
+      condition: args[4].typeName === "Dir" # (opcional) condición que tienen que cumplir los argumentos del error para que la regla se ejecute
+    transform: args[4] = args[4].toString().replace("Dir:", "") # (opcional) transformación a ejecutar sobre los argumentos del error
+    message: Poner recibió un <%=arg4%>, ¡¡cómo le vas a mandar una dirección al Poner!! # (obligatorio) mensaje de error a mostrar, soporta interpolar los argumentos del error (<%=arg0%>, <%=arg1%>, <%=arg2%>, etc
+  - when:
+      block: RepeticionCondicional
+      error: primitive-argument-type-mismatch
+    message: Todo mal, el repetir hasta espera una condición, pero le llegó un <%=arg4%>
+  - when:
+      block: AlternativaSimple
+      error: "*"
+    message: El if pinchó!!! completalo bien
 ```
