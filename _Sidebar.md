@@ -1,2 +1,1 @@
-- [[Acerca de Gobstones Web]]
 - [[Manual técnico]]
