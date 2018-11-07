@@ -165,3 +165,10 @@ En el campo `customErrors` de `meta.yml` se pueden transformar errores. Ejemplo:
       error: "*"
     message: El if pinchó!!! completalo bien
 ```
+
+## Cursos
+
+Un curso es un repositorio de GitHub con un `guides.json`. Los cursos pueden tener defaults en la carpeta `assets` que luego los ejercicios pueden heredar. Ejemplo:
+
+- https://github.com/gobstones/demo-herencia-cursos/tree/master/assets
+- https://github.com/gobstones/demo-herencia-cursos/blob/master/Unidades/0.Repaso/0.Demo%20de%20defaults/meta.yml#L24
