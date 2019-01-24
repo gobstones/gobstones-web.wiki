@@ -143,6 +143,24 @@ Tableros gobstones pueden ser renderizados usando las vestimentas del ejercicio.
     </gs-board>
 ```
 
+## Ejecución paso a paso
+Por default, las acciones del docente son atómicas, mientras que las del alumno no. Para alterar este comportamiento, se pueden usar los atributos `atomic` y `nonatomic`. Por ejemplo:
+```js
+procedure Poner3Normal(color) {
+    repeat (3) { Poner(color) }
+}
+
+/*@ATTRIBUTE@atomic@*/
+procedure Poner3Atomico(color) {
+    Poner3Normal(color)
+}
+
+program {
+    Poner3Normal(Verde)
+    Poner3Atomico(Rojo)
+}
+```
+
 ## Mapeo de errores custom
 En el campo `customErrors` de `meta.yml` se pueden transformar errores. Ejemplo:
 
