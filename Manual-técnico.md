@@ -161,7 +161,7 @@ program {
 }
 ```
 
-En Gobstones JR, se puede obtener el mismo comportamiento anteponiendo la palabra `atomic` al nombre del procedimiento.
+En Gobstones JR, se puede obtener el mismo comportamiento haciendo botón derecho en la definición de un procedimiento, y activando o desactivando la opción **Mostrar paso a paso**.
 
 ## Mapeo de errores custom
 En el campo `customErrors` de `meta.yml` se pueden transformar errores. Ejemplo:
