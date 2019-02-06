@@ -194,6 +194,11 @@ En el campo `customErrors` de `meta.yml` se pueden transformar errores. Ejemplo:
     message: El if pinchó!!! completalo bien
 ```
 
+## Bloques ocultos
+- `DefinicionDeFuncionSimpleDeclarativa`
+- `DefinicionDeFuncionSimpleConParametrosDeclarativa`
+- `DefinicionDeFuncionDeclarativa`
+
 ## Cursos
 
 Un curso es un repositorio de GitHub con un `guides.json`. Los cursos pueden tener defaults en la carpeta `assets` que luego los ejercicios pueden heredar. Ejemplo:
