@@ -171,6 +171,22 @@ program {
 
 En Gobstones JR, se puede convertir cualquier procedimiento en atómico haciendo botón derecho en la definición de un procedimiento, y activando o desactivando la opción **Mostrar paso a paso**.
 
+## Bloques ocultos
+- `DefinicionDeFuncionSimpleDeclarativa`
+- `DefinicionDeFuncionSimpleConParametrosDeclarativa`
+- `DefinicionDeFuncionDeclarativa`
+
+## Atributos para procedimientos y funciones del docente
+```js
+/*@ATTRIBUTE@tooltip@Pone una carta de cierto palo de un mazo de cartas españolas@*/
+/*@ATTRIBUTE@block_name@JugarUnaDe_@*/
+/*@ATTRIBUTE@block_dropdown@[("Bastos", 'Bastos'), ("Copas", 'Copas'), ("Espadas", 'Espadas'), ("Oros", 'Oros')]@*/
+/*@ATTRIBUTE@block_icon@data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFACAYA... etc etc etc@*/
+procedure PonerCartaDe_(palo) {
+  // ...
+}
+```
+
 ## Mapeo de errores custom
 En el campo `customErrors` de `meta.yml` se pueden transformar errores. Ejemplo:
 
@@ -193,11 +209,6 @@ En el campo `customErrors` de `meta.yml` se pueden transformar errores. Ejemplo:
       error: "*"
     message: El if pinchó!!! completalo bien
 ```
-
-## Bloques ocultos
-- `DefinicionDeFuncionSimpleDeclarativa`
-- `DefinicionDeFuncionSimpleConParametrosDeclarativa`
-- `DefinicionDeFuncionDeclarativa`
 
 ## Cursos
 
