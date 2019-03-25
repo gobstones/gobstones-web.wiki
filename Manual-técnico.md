@@ -97,6 +97,7 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`attire.visible`|**Boolean**|Mostrar la vestimenta por default|
 |`attire.user_permissions`|**Object**|Permisos|
 |`attire.user_permissions.can_toggle_visibility`|**Boolean**|Puede mostrar u ocultar la vestimenta|
+|`initialDescription`|**Boolean**|Muestra o no automáticamente la descripción al iniciar *(default: true)*|
 |`blocks`|**Object**|Configuración para el editor de bloques. Consultar en [gs-element-blockly](https://github.com/program-ar/gs-element-blockly)|
 |`customErrors`|**Object**|Mapeo de errores custom para bloques o código|
 
