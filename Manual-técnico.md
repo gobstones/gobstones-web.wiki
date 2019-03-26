@@ -34,6 +34,7 @@ Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el 
 |`*.gbb`|Tablero| 
 |`assets/attires/{nombre}/config.yml`|Asociaciones de la vestimenta {nombre}|
 |`assets/attires/{nombre}/*.{png-jpg}`|Imágenes de la vestimenta {nombre}|
+|`assets/solutions/{nombre}.{gbs-gbk}`|Solución al ejercicio|
 |`description.md`|Consigna|
 
 La estructura vieja posee algunas diferencias: **(DEPRECADO)**
@@ -102,7 +103,7 @@ Contiene metadatos del proyecto en formato [YAML](http://www.yaml.org/start.html
 |`blocks`|**Object**|Configuración para el editor de bloques. Consultar en [gs-element-blockly](https://github.com/program-ar/gs-element-blockly)|
 |`customErrors`|**Object**|Mapeo de errores custom para bloques o código|
 
-## Formato vestimenta.yml
+## Formato config.yml de vestimentas
 Las vestimentas constan de un conjunto de reglas que deben cumplirse para que una celda se "vista" con cierta imagen (o texto). Ejemplo: (en JSON)
 
 ```js
