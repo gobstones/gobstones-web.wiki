@@ -145,10 +145,36 @@ Tableros gobstones pueden ser renderizados usando las vestimentas del ejercicio.
     </gs-board>
 ```
 
-## Ejecución paso a paso
-Por default, las acciones del docente son atómicas, mientras que las del alumno no. Para alterar este comportamiento, se pueden usar los atributos `atomic` y `nonatomic`.
+## Formato extra.gbs
+Es código Gobstones con procedimientos y funciones que aparecerán en los ejercicios como "procedimientos primitivos" y "funciones primitivas". Las mismas pueden tener atributos:
+- `nonatomic`: Muestra los pasos intermedios en la ejecución paso a paso
+- `tooltip`: Descripción que aparecerá al pasar el puntero por encima.
+- `block_name`: Nombre del bloque (sobreescribe la inferencia de nombres de bloque)
+- `block_dropdown`: Datos de opciones para convertir al **único** parámetro en un dropdown.
+- `block_icon`: Imagen del icono del bloque en base64
 
-### Ejemplo en Gobstones SR
+### Ejemplo de atributos
+```js
+/*@ATTRIBUTE@tooltip@Pone una carta de cierto palo de un mazo de cartas españolas@*/
+/*@ATTRIBUTE@block_name@JugarUnaDe_@*/
+/*@ATTRIBUTE@block_dropdown@[("Bastos", 'Bastos'), ("Copas", 'Copas'), ("Espadas", 'Espadas'), ("Oros", 'Oros')]@*/
+/*@ATTRIBUTE@block_icon@data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFACAYA... etc etc etc@*/
+procedure PonerCartaDe_(palo) {
+  // ...
+}
+```
+
+### Inferencia de nombres de bloque
+Para los procedimientos que no tengan el atributo `block_name`, se generará un nombre convirtiendo de **camelCase** a lenguaje natural. Por ejemplo, `procedure unProcedimientoDelDocente() {}` generará el nombre de bloque `Un procedimiento del docente`.
+
+### Agujeros para argumentos
+En los nombres de bloque se pueden poner guiones bajos (`_`) para representar los argumentos. Los bloques de llamadas a procedimientos/funciones usarán notación infija, y nombres como `Poner_BolitasDeColor_` se traducirán en bloques de llamada como:
+![screenshot2](https://user-images.githubusercontent.com/1631752/55034156-93fd2980-4ff3-11e9-9870-56702104b2f9.png)
+
+# Ejecución paso a paso
+En la ejecución paso a paso las acciones del docente son atómicas, mientras que las del alumno no. Para alterar este comportamiento, se pueden usar los atributos `atomic` y `nonatomic`.
+
+## Ejemplo en Gobstones SR
 ```js
 procedure Poner3Normal(color) {
     repeat (3) { Poner(color) }
@@ -165,7 +191,7 @@ program {
 }
 ```
 
-### Ejemplo en Gobstones JR
+## Ejemplo en Gobstones JR
 
 ```
 <xml xmlns="http://www.w3.org/1999/xhtml"><variables></variables><block type="procedures_defnoreturn" id="K,vh!c_c,[5aAu][1N.(" x="316" y="27"><mutation isatomic="false"><arg name="color"></arg></mutation><field name="NAME">Poner3Normal</field><field name="ARG0">color</field><statement name="STACK"><block type="RepeticionSimple" id="9CG{4csXQe[W8bjqx.1J"><value name="count"><block type="math_number" id="6W7p$25K7B5H{8a.P~9o"><field name="NUM">3</field></block></value><statement name="block"><block type="Poner" id="$^%dtY8oN2o1tX;8/_!!"><value name="COLOR"><block type="variables_get" id="KpudN.sX#-B9/bv*X-YN"><mutation var="color" parent="K,vh!c_c,[5aAu][1N.("></mutation></block></value></block></statement></block></statement></block><block type="procedures_defnoreturn" id="s^tuL.~JeTwtfftwrH~a" x="325" y="210"><mutation isatomic="true"><arg name="color"></arg></mutation><field name="NAME">Poner3Atomico</field><field name="ARG0">color</field><statement name="STACK"><block type="procedures_callnoreturn" id="8oYVMe+Beps0PQ_dPi1E"><mutation name="Poner3Normal"><arg name="color"></arg></mutation><value name="ARG0"><block type="variables_get" id="v5smtPSGsJF/*kkUO6%#"><mutation var="color" parent="s^tuL.~JeTwtfftwrH~a"></mutation></block></value></block></statement></block><block type="Program" id="Phen~Gn:!??zS;Na`a$!" deletable="false" x="114" y="354"><mutation timestamp="1548369380888"></mutation><statement name="program"><block type="procedures_callnoreturn" id="/wxIJpk*e.(kZP+#j13L"><mutation name="Poner3Normal"><arg name="color"></arg></mutation><value name="ARG0"><block type="ColorSelector" id="$D=kRH,MlQ]n06%}+2Q!"><field name="ColorDropdown">Rojo</field></block></value><next><block type="procedures_callnoreturn" id="B.Pw(I{vdaVxd/EoonQa"><mutation name="Poner3Atomico"><arg name="color"></arg></mutation><value name="ARG0"><block type="ColorSelector" id="yp2c8in{}Oe+J^3B212f"><field name="ColorDropdown">Verde</field></block></value><next><block type="procedures_callnoreturn" id="!(FLw1ThEvoI.2[=!][t"><mutation name="Poner3Atomico"><arg name="color"></arg></mutation><value name="ARG0"><block type="ColorSelector" id="18tG*#!9WLI;/[-?wNpW"><field name="ColorDropdown">Negro</field></block></value></block></next></block></next></block></statement></block></xml>
@@ -173,23 +199,20 @@ program {
 
 En Gobstones JR, se puede convertir cualquier procedimiento en atómico haciendo botón derecho en la definición de un procedimiento, y activando o desactivando la opción **Mostrar paso a paso**.
 
+# Bloques disponibles
+Hay una lista de bloques disponibles en el siguiente link:
+https://github.com/Program-AR/gs-element-blockly/blob/dev/gs-element-blockly.html#L38
+
 ## Bloques ocultos
+Los siguientes bloques no se encuentran visibles por defecto:
+
 - `DefinicionDeFuncionSimpleDeclarativa`
 - `DefinicionDeFuncionSimpleConParametrosDeclarativa`
 - `DefinicionDeFuncionDeclarativa`
 
-## Atributos para procedimientos y funciones del docente
-```js
-/*@ATTRIBUTE@tooltip@Pone una carta de cierto palo de un mazo de cartas españolas@*/
-/*@ATTRIBUTE@block_name@JugarUnaDe_@*/
-/*@ATTRIBUTE@block_dropdown@[("Bastos", 'Bastos'), ("Copas", 'Copas'), ("Espadas", 'Espadas'), ("Oros", 'Oros')]@*/
-/*@ATTRIBUTE@block_icon@data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFACAYA... etc etc etc@*/
-procedure PonerCartaDe_(palo) {
-  // ...
-}
-```
+Se pueden activar usando el atributo `blocks.defaultToolbox` de `meta.yml`.
 
-## Mapeo de errores custom
+# Mapeo de errores custom
 En el campo `customErrors` de `meta.yml` se pueden transformar errores. Ejemplo:
 
 ```yml
@@ -212,7 +235,7 @@ En el campo `customErrors` de `meta.yml` se pueden transformar errores. Ejemplo:
     message: El if pinchó!!! completalo bien
 ```
 
-## Cursos
+# Cursos
 
 Un curso es un repositorio de GitHub con un `guides.json`. Los cursos pueden tener defaults en la carpeta `assets` que luego los ejercicios pueden heredar. Ejemplo:
 
