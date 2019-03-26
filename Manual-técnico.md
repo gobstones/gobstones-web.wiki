@@ -148,9 +148,9 @@ Tableros gobstones pueden ser renderizados usando las vestimentas del ejercicio.
 ## Formato extra.gbs
 Es código Gobstones con procedimientos y funciones que aparecerán en los ejercicios como "procedimientos primitivos" y "funciones primitivas". Las mismas pueden tener atributos:
 - `nonatomic`: Muestra los pasos intermedios en la ejecución paso a paso
-- `tooltip`: Descripción que aparecerá al pasar el puntero por encima.
+- `tooltip`: Descripción que aparecerá al pasar el puntero por encima
 - `block_name`: Nombre del bloque (sobreescribe la inferencia de nombres de bloque)
-- `block_dropdown`: Datos de opciones para convertir al **único** parámetro en un dropdown.
+- `block_dropdown`: Datos de opciones para convertir al **único** parámetro en un dropdown
 - `block_icon`: Imagen del icono del bloque en base64
 
 ### Ejemplo de atributos
@@ -170,6 +170,9 @@ Para los procedimientos que no tengan el atributo `block_name`, se generará un 
 ### Agujeros para argumentos
 En los nombres de bloque se pueden poner guiones bajos (`_`) para representar los argumentos. Los bloques de llamadas a procedimientos/funciones usarán notación infija, y nombres como `Poner_BolitasDeColor_` se traducirán en bloques de llamada como:
 ![screenshot2](https://user-images.githubusercontent.com/1631752/55034156-93fd2980-4ff3-11e9-9870-56702104b2f9.png)
+
+### Bloques invisibles
+Si el nombre del procedimiento/función comienza con `Aux`, no será visible para el alumno.
 
 # Ejecución paso a paso
 En la ejecución paso a paso las acciones del docente son atómicas, mientras que las del alumno no. Para alterar este comportamiento, se pueden usar los atributos `atomic` y `nonatomic`.
@@ -201,6 +204,7 @@ En Gobstones JR, se puede convertir cualquier procedimiento en atómico haciendo
 
 # Bloques disponibles
 Hay una lista de bloques disponibles en el siguiente link:
+
 https://github.com/Program-AR/gs-element-blockly/blob/dev/gs-element-blockly.html#L38
 
 ## Bloques ocultos
