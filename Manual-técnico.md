@@ -172,8 +172,8 @@ Para los procedimientos que no tengan el atributo `block_name`, se generará un 
 En los nombres de bloque se pueden poner guiones bajos (`_`) para representar los argumentos. Los bloques de llamadas a procedimientos/funciones usarán notación infija, y nombres como `Poner_BolitasDeColor_` se traducirán en bloques de llamada como:
 ![screenshot2](https://user-images.githubusercontent.com/1631752/55034156-93fd2980-4ff3-11e9-9870-56702104b2f9.png)
 
-### Bloques invisibles
-Si el nombre del procedimiento/función comienza con `Aux`, no será visible para el alumno.
+### Bloques invisibles (auxiliares)
+Si el nombre del procedimiento/función comienza con `Aux`\`aux`, no será visible para el alumno.
 
 # Ejecución paso a paso
 En la ejecución paso a paso las acciones del docente son atómicas, mientras que las del alumno no. Para alterar este comportamiento, se pueden usar los atributos `atomic` y `nonatomic`.
