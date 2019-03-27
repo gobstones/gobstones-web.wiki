@@ -31,9 +31,9 @@ Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el 
 |`backpack.gbs` y/o `backpack.gbk`|Biblioteca del estudiante (texto y bloques)|
 |`extra.gbs`|Biblioteca del docente|
 |`meta.yml`|Configuración del proyecto|
-|`*.gbb`|Tablero| 
 |`assets/attires/{nombre}/config.yml`|Asociaciones de la vestimenta {nombre}|
 |`assets/attires/{nombre}/*.{png-jpg}`|Imágenes de la vestimenta {nombre}|
+|`assets/boards/*.gbb`|Tableros iniciales posibles| 
 |`assets/solutions/{nombre}.{gbs-gbk}`|Solución al ejercicio|
 |`description.md`|Consigna|
 
