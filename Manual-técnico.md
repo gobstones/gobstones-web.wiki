@@ -170,7 +170,7 @@ Para los procedimientos que no tengan el atributo `block_name`, se generará un 
 
 ### Agujeros para argumentos
 En los nombres de bloque se pueden poner guiones bajos (`_`) para representar los argumentos. Los bloques de llamadas a procedimientos/funciones usarán notación infija, y nombres como `Poner_BolitasDeColor_` se traducirán en bloques de llamada como:
-![screenshot2]()
+![screenshot](https://user-images.githubusercontent.com/1631752/55119169-9634b600-50cf-11e9-8beb-8ab65fab4b76.png)
 
 ### Bloques invisibles (auxiliares)
 Si el nombre del procedimiento/función comienza con `Aux`\`aux`, no será visible para el alumno.
