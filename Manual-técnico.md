@@ -246,3 +246,21 @@ Un curso es un repositorio de GitHub con un `guides.json`. Los cursos pueden ten
 
 - https://github.com/gobstones/demo-herencia-cursos/tree/master/assets
 - https://github.com/gobstones/demo-herencia-cursos/blob/master/Unidades/0.Repaso/0.Demo%20de%20defaults/meta.yml#L24
+
+El archivo `guides.json` contiene un array de guías. Cada guía es un objeto:
+```json
+{
+  "name": "Nombre de la guía",
+  "repo": "usuario/repositorio",
+  "homeLink": "http://link.com/alManualDelEjercicio",
+  "exercises": [
+    {
+      {
+        "id": "2.1.1",
+        "name": "Simulando repartir caramelos",
+        "path": "Proyectos/Cap.2/Simulando repartir caramelos"
+      }
+    }
+  ]
+}
+```
