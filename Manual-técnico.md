@@ -252,14 +252,12 @@ El archivo `guides.json` contiene un array de guías. Cada guía es un objeto:
 {
   "name": "Nombre de la guía",
   "repo": "usuario/repositorio",
-  "homeLink": "http://link.com/alManualDelEjercicio",
+  "homeLink": "http://link.com/alManualDeLaGuía",
   "exercises": [
     {
-      {
-        "id": "2.1.1",
-        "name": "Simulando repartir caramelos",
-        "path": "Proyectos/Cap.2/Simulando repartir caramelos"
-      }
+      "id": "2.1.1",
+      "name": "Simulando repartir caramelos",
+      "path": "Proyectos/Cap.2/Simulando repartir caramelos"
     }
   ]
 }
