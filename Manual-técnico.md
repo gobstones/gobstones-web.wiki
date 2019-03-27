@@ -166,7 +166,7 @@ procedure PonerCartaDe_(palo) {
 ```
 
 ### Inferencia de nombres de bloque
-Para los procedimientos que no tengan el atributo `block_name`, se generará un nombre convirtiendo de **camelCase** a lenguaje natural. Por ejemplo, `procedure unProcedimientoDelDocente() {}` generará el nombre de bloque `Un procedimiento del docente`.
+Para los procedimientos que no tengan el atributo `block_name`, se generará un nombre convirtiendo de **camelCase** a lenguaje natural. Por ejemplo, `procedure UnProcedimientoDelDocente() {}` generará el nombre de bloque `Un procedimiento del docente`.
 
 ### Agujeros para argumentos
 En los nombres de bloque se pueden poner guiones bajos (`_`) para representar los argumentos. Los bloques de llamadas a procedimientos/funciones usarán notación infija, y nombres como `Poner_BolitasDeColor_` se traducirán en bloques de llamada como:
