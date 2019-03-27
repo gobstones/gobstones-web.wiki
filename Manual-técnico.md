@@ -173,7 +173,7 @@ En los nombres de bloque se pueden poner guiones bajos (`_`) para representar lo
 ![screenshot](https://user-images.githubusercontent.com/1631752/55119169-9634b600-50cf-11e9-8beb-8ab65fab4b76.png)
 
 ### Bloques invisibles (auxiliares)
-Si el nombre del procedimiento/función comienza con `Aux` o `aux`, no será visible para el alumno.
+Si el nombre del procedimiento o función comienza con `Aux` o `aux`, respectivamente, no será visible para el alumno.
 
 # Ejecución paso a paso
 En la ejecución paso a paso las acciones del docente son atómicas, mientras que las del alumno no. Para alterar este comportamiento, se pueden usar los atributos `atomic` y `nonatomic`.
