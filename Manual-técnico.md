@@ -126,7 +126,7 @@ Las vestimentas constan de un conjunto de reglas que deben cumplirse para que un
 ## Formato *.md
 Es el [Markdown](https://guides.github.com/features/mastering-markdown/) de toda la vida. Se pueden usar emojis escribiendo su identificador entre dos puntos (:) - [Lista completa](https://github.com/iamcal/js-emoji/blob/09465270019295c39f470e855e7a0788185f61c5/lib/emoji.js#L610).
 
-Se pueden poner imágenes usando link a una imagen en base64. Para incluir imágenes que carguen rápido, puedan usarse offline y estén bien centradas, se recomienda poner el contenido en base64 directamente en el .md con `<center>![La imagen en base64](data:image/png;base64,iV...)</center>`. 
+Se pueden poner imágenes usando link a una imagen en base64. Para incluir imágenes que carguen rápido y puedan usarse offline, se recomienda poner el contenido en base64 directamente en el .md con `<center>![La imagen en base64](data:image/png;base64,iV...)</center>`. 
 Conversor: [https://www.base64-image.de/](https://www.base64-image.de/).
 
 Tableros gobstones pueden ser renderizados usando las vestimentas del ejercicio. Ejemplo:
