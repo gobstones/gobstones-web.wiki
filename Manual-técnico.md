@@ -13,7 +13,9 @@ Los componentes de vista usan [Web Components](https://www.webcomponents.org/) c
 
 Usamos [Travis CI](https://travis-ci.org/) como servidor de integración contínua para automatizar los deploys y/o correr tests.
 
-Todos los proyectos están escritos en *JavaScript* ([ES6](http://es6-features.org/)), salvo el tablero que usa [CoffeeScript](http://coffeescript.org/). 
+Todos los proyectos están escritos en *JavaScript* ([ES6](http://es6-features.org/)), salvo el tablero que usa [CoffeeScript](http://coffeescript.org/).
+
+Issue Tracker: https://tinyurl.com/gobstoboard
 
 ## Versión desktop
 Está hecha con [Electron](https://electron.atom.io/). Hay instrucciones de cómo generar los binarios en el `README` de **gobstones-web**.
