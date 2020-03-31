@@ -1,3 +1,3 @@
 Welcome to the gobstones-web wiki!
 
-[Manual técnico](Manual-técnico)
+[Manual técnico para usuarios](Manual-técnico-para-usuarios)
