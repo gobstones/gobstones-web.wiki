@@ -14,7 +14,9 @@ Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el 
 |`assets/solutions/{nombre}.{gbs-gbk}`|Solución al ejercicio|
 |`description.md`|Consigna|
 
-La estructura vieja posee algunas diferencias: **(DEPRECADO)**
+## Estructura vieja (DEPRECADA)
+
+La estructura vieja posee algunas diferencias:
 
 |Nombre de archivo|Uso|
 |--------------------------|-----|
@@ -27,6 +29,8 @@ La estructura vieja posee algunas diferencias: **(DEPRECADO)**
 |`attires/{nombre}/*.{png-jpg}`|Imágenes de la vestimenta {nombre}|
 |`description.md`|Consigna|
 |`image.png`|Imagen de 300x300 para portada|
+
+## Formatos
 
 ## Formato *.gbs
 Es código gobstones en texto plano.
