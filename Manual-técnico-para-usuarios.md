@@ -1,28 +1,3 @@
-# Arquitectura general
-
-El proyecto consta de varios componentes:
-- [gobstones-web](https://github.com/gobstones/gobstones-web) ([producción-código](https://gobstones.github.io/gobstones-sr) - [producción-junior](https://gobstones.github.io/gobstones-jr) - [staging-código](https://gobstones.github.io/gobstones-sr-staging) - [staging-junior](https://gobstones.github.io/gobstones-jr-staging)): Componente frontend del IDE, donde se ejecutan las soluciones.
-- [gs-board](https://github.com/gobstones/gs-board): Componente que renderiza el tablero.
-- [gs-element-blockly](https://github.com/program-ar/gs-element-blockly): Componente que renderiza el editor de bloques (creado con [Blockly](https://developers.google.com/blockly/)).
-- [gobstones-interpreter](https://github.com/gobstones/gobstones-interpreter): Intérprete del lenguaje.
-- [gobstones-cli](https://github.com/gobstones/gobstones-cli): Herramienta de línea de comandos para ejecutar el intérprete.
-- [gs-weblang-core](https://github.com/gobstones/gs-weblang-core) (**INTÉRPRETE VIEJO - DEPRECADO**): Intérprete del lenguaje.
-- [ace-editor](https://github.com/ajaxorg/ace): Componente third party para mostrar un editor con resaltado de sintaxis. ¡Soporta la sintaxis de Gobstones!
-
-Los componentes de vista usan [Web Components](https://www.webcomponents.org/) con el framework [Polymer](https://www.polymer-project.org/) y manejan las dependencias usando [Bower](https://bower.io/). Los deploys se hacen a [Github Pages](https://pages.github.com/).
-
-Usamos [Travis CI](https://travis-ci.org/) como servidor de integración contínua para automatizar los deploys y/o correr tests.
-
-Todos los proyectos están escritos en *JavaScript* ([ES6](http://es6-features.org/)), salvo el tablero que usa [CoffeeScript](http://coffeescript.org/).
-
-Issue Tracker: https://tinyurl.com/gobstoboard
-
-## Versión desktop
-Está hecha con [Electron](https://electron.atom.io/). Hay instrucciones de cómo generar los binarios en el `README` de **gobstones-web**.
-
-## Contribución
-Toda propuesta de cambio debe ser realizada mediante un pull request, en donde se discutirá la solución entre todos los mantenedores.
-
 # Estructura de un proyecto .gbp
 
 Los archivos de proyecto `.gbp` son en realidad archivos zip encubiertos con el siguiente contenido: 
