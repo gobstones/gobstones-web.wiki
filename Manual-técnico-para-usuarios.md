@@ -239,3 +239,7 @@ El archivo `guides.json` contiene un array de guías. Cada guía es un objeto:
   ]
 }
 ```
+
+## Lista global de cursos
+
+La lista global de cursos que toma Gobstones Web está en https://github.com/gobstones/gobstones-web/wiki/Courses
