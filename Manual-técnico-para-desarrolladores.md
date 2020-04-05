@@ -1,4 +1,4 @@
-*(Actualizado a Abril 2019)*
+*(Actualizado a Abril 2020)*
 
 **Ver también**: [Manual técnico para usuarios](https://github.com/gobstones/gobstones-web/wiki/Manual-t%C3%A9cnico-para-usuarios) y el `README.md` de cada proyecto.
 
